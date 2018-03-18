@@ -17,9 +17,8 @@ To run this app locally, use the Environmental Variables in your IDE, or set the
 *Locally on the CLI:* Run `./setEnvironmentVariables.sh`  
 *In the IDE:* Set the Run Configurations Environmental Variables.
 
-For example I set the variable `DATABASE_URL: postgres://postgres:@localhost:5432/cyclingirelandevents`
+For example, I set the variable `DATABASE_URL` to `postgres://postgres:@localhost:5432/cyclingirelandevents`  
 A breakdown of the properties are  
-
 * Username is postgres
 * Password is blank in my environment, so "".
 
