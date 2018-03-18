@@ -14,8 +14,8 @@
 This app uses the `DATABASE_URL` to connect to the database. This is a requirement for it to be deployed to Heroku.  
 To run this app locally, use the Environmental Variables in your IDE, or set them in the CLI if using that way to Build, Test and Run.
 
-*Locally on the CLI:* Run `./setEnvironmentVariables.sh`  
-*In the IDE:* Set the Run Configurations Environmental Variables.
+**Locally on the CLI:** Run `./setEnvironmentVariables.sh`  
+**In the IDE:** Set the Run Configurations Environmental Variables.
 
 For example, I set the variable `DATABASE_URL` to `postgres://postgres:@localhost:5432/cyclingirelandevents`  
 A breakdown of the properties are  
