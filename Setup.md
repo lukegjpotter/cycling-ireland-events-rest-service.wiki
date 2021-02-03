@@ -41,5 +41,7 @@ I'm on a Mac, and it won't let me install `phantomjs` to `/usr/bin`, so I have a
    `source ~/.bash_profile` to add it to the path.
 1. Test if it is added to your CLI by executing `phantomjs`, to exit `Ctrl+C`.
 
-For remote running of PhantomJS on Heroku, use the following:  
-TODO: Add Heroku Build Path Instructions
+## Heroku BuildPack
+To add the Heroku BuildPack for PhantomJS, use the following:
+    $ heroku buildpacks:add https://github.com/stomita/heroku-buildpack-phantomjs
+    $ git push heroku master
