@@ -43,5 +43,6 @@ I'm on a Mac, and it won't let me install `phantomjs` to `/usr/bin`, so I have a
 
 ## Heroku BuildPack
 To add the Heroku BuildPack for PhantomJS, use the following:
+
     $ heroku buildpacks:add https://github.com/stomita/heroku-buildpack-phantomjs
     $ git push heroku master
